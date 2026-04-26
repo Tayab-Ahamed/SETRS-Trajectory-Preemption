@@ -1,0 +1,16 @@
+<routes>
+    <!-- Vehicle Types -->
+    <vType id="ambulance" accel="2.0" decel="4.5" sigma="0.5" length="5" maxSpeed="20" color="1,0,0" vClass="emergency" guiShape="emergency"/>
+    <vType id="car" accel="1.0" decel="4.5" sigma="0.5" length="5" maxSpeed="13.9" color="0.5,0.5,0.5"/>
+
+    <!-- Route (left to right along the corridor) -->
+    <route id="route0" edges="A0B0 B0C0 C0D0 D0E0"/>
+
+    <!-- Vehicles -->
+    <vehicle id="ambulance_1" type="ambulance" route="route0" depart="0"/>
+    
+    <vehicle id="car_1" type="car" route="route0" depart="2"/>
+    <vehicle id="car_2" type="car" route="route0" depart="4"/>
+    <vehicle id="car_3" type="car" route="route0" depart="10"/>
+    <vehicle id="car_4" type="car" route="route0" depart="15"/>
+</routes>

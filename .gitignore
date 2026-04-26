@@ -1,0 +1,48 @@
+# Node / frontend
+node_modules/
+dist/
+.vite/
+.expo/
+.expo-shared/
+.parcel-cache/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local env / secrets
+.env
+.env.*
+!.env.example
+
+# Logs / temp artifacts
+*.log
+*.out
+*.err
+*.tmp
+*.bak
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local archives / generated exports
+*.zip
+.expo-export-check/
+.expo-home/
+
+# Heavy local simulation artifacts
+sumo/map.osm.pbf
+sumo/network.net.xml
+
+# Playwright / browser leftovers
+playwright-report/
+test-results/

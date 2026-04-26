@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "travel_time_sec": 1078.0,
+    "avg_speed_mps": 6.45,
+    "waiting_sec": 300.0,
+    "stops": 7,
+    "avg_car_delay": 300.0
+  },
+  "smart": {
+    "travel_time_sec": 1075.0,
+    "avg_speed_mps": 6.44,
+    "waiting_sec": 300.0,
+    "stops": 7,
+    "avg_car_delay": 300.0
+  }
+}

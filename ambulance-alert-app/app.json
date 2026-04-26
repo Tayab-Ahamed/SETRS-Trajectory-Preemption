@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Ambulance Alert App",
+    "slug": "ambulance-alert-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}

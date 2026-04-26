@@ -1,0 +1,60 @@
+[
+  {
+    "scenario": "low",
+    "vehicles": 20,
+    "baseline": {
+      "travel_time_sec": 1510.0,
+      "avg_speed_mps": 6.76,
+      "waiting_sec": 81.0,
+      "stops": 11
+    },
+    "smart_adaptive": {
+      "travel_time_sec": 1134.0,
+      "avg_speed_mps": 9.0,
+      "waiting_sec": 51.0,
+      "stops": 3,
+      "improvement_pct": 24.9
+    }
+  },
+  {
+    "scenario": "medium",
+    "vehicles": 60,
+    "baseline": {
+      "travel_time_sec": 1924.0,
+      "avg_speed_mps": 5.31,
+      "waiting_sec": 82.0,
+      "stops": 19
+    },
+    "smart_adaptive": {
+      "travel_time_sec": 1435.0,
+      "avg_speed_mps": 7.11,
+      "waiting_sec": 61.0,
+      "stops": 12,
+      "improvement_pct": 25.4
+    }
+  },
+  {
+    "scenario": "high",
+    "vehicles": 120,
+    "baseline": {
+      "travel_time_sec": 5928.0,
+      "avg_speed_mps": 1.72,
+      "waiting_sec": 298.0,
+      "stops": 61
+    },
+    "smart_adaptive": {
+      "travel_time_sec": 4860.0,
+      "avg_speed_mps": 2.1,
+      "waiting_sec": 507.0,
+      "stops": 62,
+      "improvement_pct": 18.0
+    },
+    "smart_aggressive": {
+      "travel_time_sec": 4021.0,
+      "avg_speed_mps": 2.54,
+      "waiting_sec": 251.0,
+      "stops": 74,
+      "improvement_pct": 32.2
+    }
+  }
+]

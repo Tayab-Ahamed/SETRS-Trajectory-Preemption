@@ -1,0 +1,66 @@
+<routes>
+  <vType id="ambulance" accel="2.0" decel="4.5" sigma="0.1" length="5.5" maxSpeed="13.9" color="1,0,0" guiShape="emergency" priority="10"/>
+  <vType id="car" accel="1.0" decel="4.5" sigma="0.5" length="4.5" maxSpeed="11.1" color="0.6,0.6,0.6"/>
+  <route id="amb_route" edges="40696222 464465165#0 464465165#1 1453814098#0 1453814098#1 688824218#0 688824218#1 688824218#2 688824218#3 688824218#4 688824218#5 688824218#6 172853384#0 -254053176#3 -254053176#2 -383732625#3 -383732625#2 -383732625#1 -383732625#0 -1322924310#1 -1322924310#0 -147561889#5 383732627#0 383732628 -147575166#1 -147575166#0 -309194367#5 290639790#13 290639790#14 290639790#15 290639790#16 290639790#17 290639790#19 290639790#21 290639790#22 172853383#2 688824219#0 239438926 1148460323#0 1148460323#1 1148460323#2 558769477#0 558769477#1 558769477#2 1259660749 1474602675 760115261#1 760115261#2 1384542546 558769473 558769498 1453852941 1076239678#0 1076239678#1 23542230#0 23542230#1 23542230#2 1150877184 332775565 1357130528#0 1357130528#1 32292881#1 32292881#2 32292881#3 32292881#4 32292881#5 32292881#7 -32315837#1 -32315837#0 -32315831#2 -32315831#0 -32315985#2 -32316489#8 -32316489#7 -32316489#6 -32316489#5 -32316489#4 -32316489#2 -32316489#1 -32316489#0 213065296#0 213065296#1 213065296#2 -82121110#4 -800392191#1 -800392191#0 1097981416 213065230#2 213065293#0 213065293#1 213065293#2 -38767931#9 -38767931#8 -38767931#7 -38767931#6 -38767931#5 -38767931#4 -38767931#3 -38767931#2 -38767931#1 -38767931#0 -98402109#12 -98402109#11 -98402109#10 -98402109#9 -98402109#8 -98402109#7 -98402109#6 -98402109#5 -98402109#4 -98402109#3 -98402109#2 -98402109#1 -98402109#0 -1249434048#3 -1249434048#2 1428921867 1098174363#0 1098174363#1 -213068026#0 -213068037#6 -213068037#5 -213068037#4 -213068037#3 -213068037#2 -213068037#1 -213068037#0 213068035#1 213068035#2 213068035#3 213068035#4 -1097981399#1 -1097981399#0 -53632472#2 -53632472#1 -53632472#0 1097981422 213068005#5 213068005#6 213068005#7 213068005#8 213068005#9 -1249434048#0 -38767920#28 -38767920#27 -38767920#26 -38767920#25 -38767920#24 -213056998#8 -213056998#7 213057081#0 213057081#1 213057081#2 -213057070#3 -213057070#2 -213057070#1 -213057070#0 213057071#3 -38767923#17 -38767923#16 -38767923#15 -213057085#4 -213057085#3 -213057063#2 -213057063#1 -213057063#0 1097981420 -213057067#3 -213057067#2 -213057067#1 -213057067#0 -38767920#16 -38767920#15 -38767920#14 -38767920#13 462585134 38770994#1 38770994#2 -1428512609#2 -1428512609#1 -1098174323 1098174322#2 -1105193357#0 995122842#0 995122842#1 995122842#2 995122842#3 -38770891#5 -38770891#4 -38770891#3 -38770891#2 -38770891#1 -38770891#0 -401993930#7 -401993930#5 -401993930#4 -401993930#3 -401993930#2 -401993930#0 -763293417#0 -763293418#8 -763293418#6 -763293418#5 -763293418#4 -763293418#3 -763293418#2 -763293418#1 -763293418#0 -1094036272#9 -1094036272#8 -1094036272#7 -1094036272#6 -1094036272#5 -1094036272#4 -1094036272#3 -1094036272#1 -1094036272#0 -28126844#9 -28126844#8 -28126844#6 -28126844#5 -28126844#4 -28126844#3 -28126844#2 -28126844#1 -28126844#0 1093290439#0 1313664728#1 1313664728#2 1313664728#6 1313664728#7 1313664728#8 1313664728#9 1313664728#12 133632532#0 23443806#7 23443806#8 23443806#9 766406977 133632534#0 133632534#1 133632534#2 133632534#3 133632534#4 133632534#5 133632534#6 24296042#1 -385361398#2 -385361398#1 -377262076#0 -377261619#2 -377261619#0 328839327#0 328839327#1 328839327#2 377262075#1 377262075#2 24296042#6 763290548#0 763290548#1 763290548#2 763290548#3 763290548#4 763290548#6 763290548#7 1307397842#1 1307397842#3 1307397842#4 23029696#1 23029696#2 23029696#3 23029696#4 23029696#5 23029696#6 23029696#7 1102326203#1 1102326203#2 1102326203#3 1102326203#4 1297594196#0 1297594196#1 1387723070#0 1387723070#1 1387723070#3 23029701#0 23029701#1 23029701#2 23029701#3 23029701#4 23029701#5 23029701#6 23029701#7 23029701#9 23029701#10 23029701#11 23029701#12 23029701#13 23029701#15 23029701#16"/>
+  <vehicle id="car_0" type="car" route="amb_route" depart="0" departSpeed="random"/>
+  <vehicle id="car_1" type="car" route="amb_route" depart="5" departSpeed="random"/>
+  <vehicle id="car_2" type="car" route="amb_route" depart="10" departSpeed="random"/>
+  <vehicle id="car_3" type="car" route="amb_route" depart="15" departSpeed="random"/>
+  <vehicle id="car_4" type="car" route="amb_route" depart="20" departSpeed="random"/>
+  <vehicle id="car_5" type="car" route="amb_route" depart="25" departSpeed="random"/>
+  <vehicle id="car_6" type="car" route="amb_route" depart="30" departSpeed="random"/>
+  <vehicle id="car_7" type="car" route="amb_route" depart="35" departSpeed="random"/>
+  <vehicle id="car_8" type="car" route="amb_route" depart="40" departSpeed="random"/>
+  <vehicle id="car_9" type="car" route="amb_route" depart="45" departSpeed="random"/>
+  <vehicle id="car_10" type="car" route="amb_route" depart="50" departSpeed="random"/>
+  <vehicle id="car_11" type="car" route="amb_route" depart="55" departSpeed="random"/>
+  <vehicle id="car_12" type="car" route="amb_route" depart="60" departSpeed="random"/>
+  <vehicle id="car_13" type="car" route="amb_route" depart="65" departSpeed="random"/>
+  <vehicle id="car_14" type="car" route="amb_route" depart="70" departSpeed="random"/>
+  <vehicle id="car_15" type="car" route="amb_route" depart="75" departSpeed="random"/>
+  <vehicle id="car_16" type="car" route="amb_route" depart="80" departSpeed="random"/>
+  <vehicle id="car_17" type="car" route="amb_route" depart="85" departSpeed="random"/>
+  <vehicle id="car_18" type="car" route="amb_route" depart="90" departSpeed="random"/>
+  <vehicle id="ambulance_0" type="ambulance" route="amb_route" depart="90" departSpeed="max"/>
+  <vehicle id="car_19" type="car" route="amb_route" depart="95" departSpeed="random"/>
+  <vehicle id="car_20" type="car" route="amb_route" depart="100" departSpeed="random"/>
+  <vehicle id="car_21" type="car" route="amb_route" depart="105" departSpeed="random"/>
+  <vehicle id="car_22" type="car" route="amb_route" depart="110" departSpeed="random"/>
+  <vehicle id="car_23" type="car" route="amb_route" depart="115" departSpeed="random"/>
+  <vehicle id="car_24" type="car" route="amb_route" depart="120" departSpeed="random"/>
+  <vehicle id="car_25" type="car" route="amb_route" depart="125" departSpeed="random"/>
+  <vehicle id="car_26" type="car" route="amb_route" depart="130" departSpeed="random"/>
+  <vehicle id="car_27" type="car" route="amb_route" depart="135" departSpeed="random"/>
+  <vehicle id="car_28" type="car" route="amb_route" depart="140" departSpeed="random"/>
+  <vehicle id="car_29" type="car" route="amb_route" depart="145" departSpeed="random"/>
+  <vehicle id="car_30" type="car" route="amb_route" depart="150" departSpeed="random"/>
+  <vehicle id="car_31" type="car" route="amb_route" depart="155" departSpeed="random"/>
+  <vehicle id="car_32" type="car" route="amb_route" depart="160" departSpeed="random"/>
+  <vehicle id="car_33" type="car" route="amb_route" depart="165" departSpeed="random"/>
+  <vehicle id="car_34" type="car" route="amb_route" depart="170" departSpeed="random"/>
+  <vehicle id="car_35" type="car" route="amb_route" depart="175" departSpeed="random"/>
+  <vehicle id="car_36" type="car" route="amb_route" depart="180" departSpeed="random"/>
+  <vehicle id="car_37" type="car" route="amb_route" depart="185" departSpeed="random"/>
+  <vehicle id="car_38" type="car" route="amb_route" depart="190" departSpeed="random"/>
+  <vehicle id="car_39" type="car" route="amb_route" depart="195" departSpeed="random"/>
+  <vehicle id="car_40" type="car" route="amb_route" depart="200" departSpeed="random"/>
+  <vehicle id="car_41" type="car" route="amb_route" depart="205" departSpeed="random"/>
+  <vehicle id="car_42" type="car" route="amb_route" depart="210" departSpeed="random"/>
+  <vehicle id="car_43" type="car" route="amb_route" depart="215" departSpeed="random"/>
+  <vehicle id="car_44" type="car" route="amb_route" depart="220" departSpeed="random"/>
+  <vehicle id="car_45" type="car" route="amb_route" depart="225" departSpeed="random"/>
+  <vehicle id="car_46" type="car" route="amb_route" depart="230" departSpeed="random"/>
+  <vehicle id="car_47" type="car" route="amb_route" depart="235" departSpeed="random"/>
+  <vehicle id="car_48" type="car" route="amb_route" depart="240" departSpeed="random"/>
+  <vehicle id="car_49" type="car" route="amb_route" depart="245" departSpeed="random"/>
+  <vehicle id="car_50" type="car" route="amb_route" depart="250" departSpeed="random"/>
+  <vehicle id="car_51" type="car" route="amb_route" depart="255" departSpeed="random"/>
+  <vehicle id="car_52" type="car" route="amb_route" depart="260" departSpeed="random"/>
+  <vehicle id="car_53" type="car" route="amb_route" depart="265" departSpeed="random"/>
+  <vehicle id="car_54" type="car" route="amb_route" depart="270" departSpeed="random"/>
+  <vehicle id="car_55" type="car" route="amb_route" depart="275" departSpeed="random"/>
+  <vehicle id="car_56" type="car" route="amb_route" depart="280" departSpeed="random"/>
+  <vehicle id="car_57" type="car" route="amb_route" depart="285" departSpeed="random"/>
+  <vehicle id="car_58" type="car" route="amb_route" depart="290" departSpeed="random"/>
+  <vehicle id="car_59" type="car" route="amb_route" depart="295" departSpeed="random"/>
+</routes>
